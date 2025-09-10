@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Meine Fotoseite</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>Festival und Feuerspaß von Floky 2025</h1>
+  </header>
+
+  <main>
+    <section class="gallery">
+      <img src="./img/img1.jpg" alt="Foto 1">
+      <img src="./img/img2.jpg" alt="Foto 2">
+      <img src="./img/img3.jpg" alt="Foto 3">
+      <img src="./img/img4.jpg" alt="Foto 4">
+      <img src="./img/img5.jpg" alt="Foto 5">
+      <img src="./img/img6.jpg" alt="Foto 6">
+    </section>
+  </main>
+
+  <footer>
+    <p>Florian´s Feierei Festival Fotos</p>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Bildansicht">
+    <button class="lb-btn lb-close" id="lbClose" aria-label="Schließen">×</button>
+    <button class="lb-btn lb-prev" id="lbPrev" aria-label="Vorheriges Bild">‹</button>
+
+    <figure class="lb-figure">
+      <img id="lbImage" alt="">
+      <figcaption id="lbCaption"></figcaption>
+    </figure>
+
+    <button class="lb-btn lb-next" id="lbNext" aria-label="Nächstes Bild">›</button>
+    <div class="lb-backdrop" id="lbBackdrop"></div>
+  </div>
+
+
+  <script src="./script.js"></script>
+</body>
+
+</html>

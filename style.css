@@ -1,0 +1,148 @@
+body {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  color: #333;
+}
+
+header {
+  background: #6c5ce7;
+  color: white;
+  text-align: center;
+  padding: 30px 0;
+  font-size: 2em;
+}
+
+main {
+  flex: 1;
+  padding: 20px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  padding: 20px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s;
+  cursor: pointer;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+footer {
+  background: black;
+  color: white;
+  text-align: center;
+  position: fixed;
+  left: 0px;
+  bottom: 0px;
+  height: 64px;
+  width: 100%;
+  padding: 32px;
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  font-family: inherit;
+}
+
+.lightbox.open {
+  display: flex;
+}
+
+.lb-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, .85);
+}
+
+.lb-figure {
+  position: relative;
+  max-width: min(92vw, 1200px);
+  max-height: 88vh;
+  margin: 0;
+  z-index: 1;
+  display: grid;
+  gap: .5rem;
+  align-items: center;
+  justify-items: center;
+}
+
+.lb-figure img {
+  max-width: 100%;
+  max-height: 80vh;
+  border-radius: 10px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, .4);
+}
+
+.lb-figure figcaption {
+  color: #ddd;
+  font-size: .95rem;
+  text-align: center;
+}
+
+.lb-btn {
+  position: absolute;
+  z-index: 2;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  background: rgba(0, 0, 0, .35);
+  font-size: 28px;
+  line-height: 1;
+  transition: transform .1s ease, background .2s ease;
+}
+
+.lb-btn:hover {
+  background: rgba(255, 255, 255, .15);
+  transform: scale(1.05);
+}
+
+.lb-close {
+  top: 20px;
+  right: 20px;
+  font-size: 32px;
+}
+
+.lb-prev {
+  left: max(20px, 3vw);
+}
+
+.lb-next {
+  right: max(20px, 3vw);
+}
+
+.lb-prev,
+.lb-next {
+  font-size: 34px;
+  height: 54px;
+  width: 54px;
+}
+
+.lb-btn:focus {
+  outline: 2px solid #7aa2ff;
+  outline-offset: 2px;
+}
